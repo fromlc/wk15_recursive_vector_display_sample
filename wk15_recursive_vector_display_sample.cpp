@@ -24,6 +24,9 @@ void forwardVectorDisplay(std::vector<int>& _vi)
 {
     if (!_vi.empty())
         rForwardVectorDisplay(_vi, 0);
+
+    else
+        std::cout << "Empty vector\n";
 }
 
 //------------------------------------------------------------------------------
@@ -47,6 +50,9 @@ void reverseVectorDisplay(std::vector<int>& _vi)
 {
     if (!_vi.empty())
         rReverseVectorDisplay(_vi, _vi.size() - 1);
+
+    else
+        std::cout << "Empty vector\n";
 }
 
 //------------------------------------------------------------------------------
@@ -69,7 +75,7 @@ void rReverseVectorDisplay(std::vector<int>& _vi, size_t vIndex)
 //------------------------------------------------------------------------------
 int main()
 {
-    std::vector<int> vi = { 1, 2, 3, 4, 5 };
+    std::vector<int> vi = { 11, 22, 33, 44, 55 };
 
     std::cout << "\nvector elements in forward order:\n";
     forwardVectorDisplay(vi);
